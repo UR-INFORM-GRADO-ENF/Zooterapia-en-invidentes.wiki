@@ -1,5 +1,11 @@
 Artículo 1: Historia del perro guía
 
-Resumen: sdfjkalsdjkflasdjfljasd
+Resumen:
 
-Link: [Artículo1](https://github.com/UR-INFORM-GRADO-ENF/recursos-utilizados-para-trabajo-2-y-3-de-power-point-equipo-de-clase/blob/master/EnunciadoTrabajo_2_PowerPoint.pdf)
+Link: [Artículo1] 
+
+Artículo 2: Aspectos a tener en cuenta en la implantación de un programa de terapia asistida por animales en pediatría en un hospital
+
+Resumen:
+
+Link: 
