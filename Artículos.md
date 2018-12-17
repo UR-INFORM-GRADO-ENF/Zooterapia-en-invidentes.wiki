@@ -1,4 +1,4 @@
-Artículo 1: cjladfljkañsjldf
+Artículo 1: Historia del perro guía
 
 Resumen: sdfjkalsdjkflasdjfljasd
 
