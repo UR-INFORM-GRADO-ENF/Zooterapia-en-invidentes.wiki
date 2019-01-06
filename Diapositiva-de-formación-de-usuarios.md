@@ -1,0 +1,1 @@
+[Cómo se forman para ser un equipo](https://github.com/UR-INFORM-GRADO-ENF/Zooterapia-en-invidentes/blob/master/Diapositiva13.JPG)
