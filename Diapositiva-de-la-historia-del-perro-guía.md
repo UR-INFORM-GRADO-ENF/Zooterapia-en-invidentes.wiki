@@ -1,0 +1,1 @@
+[Historia del perro guía](https://github.com/UR-INFORM-GRADO-ENF/Zooterapia-en-invidentes/blob/master/Diapositiva6.JPG)
