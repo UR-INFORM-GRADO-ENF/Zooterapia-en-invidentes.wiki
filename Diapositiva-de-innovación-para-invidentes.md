@@ -1,0 +1,1 @@
+[Semáforos controlados por bluethoot o mando a distancia](https://github.com/UR-INFORM-GRADO-ENF/Zooterapia-en-invidentes/blob/master/Diapositiva16.JPG)
