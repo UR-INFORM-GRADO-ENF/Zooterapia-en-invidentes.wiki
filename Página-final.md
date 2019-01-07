@@ -1,0 +1,1 @@
+En el póster se desarrolla la historia del perro guía, el decálogo del perro guía y una breve pincelada sobre la Terapia Asistida por Animales (TAA).
