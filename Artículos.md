@@ -1,6 +1,7 @@
 Artículo 1: Historia del perro guía
 
-Resumen:
+Resumen: Orígenes del perro guía
+A la hora de establecer los orígenes del adiestramiento del perro guía tenemos que remontarnos a 1827, en Austria, donde Leopold Chimani escribió un libro que incluía la historia de Joseph Resinguer, nacido en 1775, ciego desde los 17 años, que había adiestrado a sus tres perros.
 
 Link: [Artículo 1](https://github.com/UR-INFORM-GRADO-ENF/Zooterapia-en-invidentes/blob/master/Historia%20del%20perro%20gu%C3%ADa.pdf)
 
